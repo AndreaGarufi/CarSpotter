@@ -9969,6 +9969,50 @@
         "launchYear": 2008
       },
       {
+        "name": "Mercedes-AMG GT 43 4MATIC+ Coupé 4 porte (X290)",
+        "isIcon": false,
+        "productionRun": 15000,
+        "priceEuro": 99775.0,
+        "horsepower": 367,
+        "salesVolume": 15000,
+        "popCultureScore": 50,
+        "technicalInnovation": 70,
+        "launchYear": 2018
+      },
+      {
+        "name": "Mercedes-AMG GT 53 4MATIC+ Coupé 4 porte (X290)",
+        "isIcon": false,
+        "productionRun": 15000,
+        "priceEuro": 119417.0,
+        "horsepower": 435,
+        "salesVolume": 15000,
+        "popCultureScore": 55,
+        "technicalInnovation": 75,
+        "launchYear": 2018
+      },
+      {
+        "name": "Mercedes-AMG GT 63 4MATIC+ Coupé 4 porte (X290)",
+        "isIcon": false,
+        "productionRun": 6000,
+        "priceEuro": 161568.0,
+        "horsepower": 585,
+        "salesVolume": 6000,
+        "popCultureScore": 60,
+        "technicalInnovation": 75,
+        "launchYear": 2018
+      },
+      {
+        "name": "Mercedes-AMG GT 63 S 4MATIC+ Coupé 4 porte (X290)",
+        "isIcon": false,
+        "productionRun": 8000,
+        "priceEuro": 175049.0,
+        "horsepower": 639,
+        "salesVolume": 8000,
+        "popCultureScore": 70,
+        "technicalInnovation": 80,
+        "launchYear": 2018
+      },
+      {
         "name": "Mercedes-AMG GT Black Series",
         "isIcon": false,
         "productionRun": 1700,
